@@ -7,7 +7,7 @@ export default function HeroSlider() {
         {/* Background Image */}
         <div 
           className="slide-bg" 
-          style={{ backgroundImage: "url('https://ksbakers.com/wp-content/uploads/2023/12/Slider-Banner-1.6.png')" }}
+          style={{ backgroundImage: "url('/images/hero-banner.png')" }}
         ></div>
         
         {/* Dark overlay for readability */}

@@ -9,9 +9,10 @@ export default function Footer({ onNavigate }) {
           {/* Column 1: About */}
           <div className="footer-col about-col">
             <img 
-              src="https://ksbakers.com/wp-content/uploads/2023/11/KS-Bakers-Footer-logo-white.png" 
+              src="/images/logo-white.png" 
               alt="KS Bakers Footer Logo" 
               className="footer-logo"
+              loading="lazy"
             />
             <p className="about-text">
               At KS Bakers, our story is one of passion, dedication, and unwavering commitment to crafting the finest baked goods. What began as a modest venture in 1999 has evolved into a beloved brand with a reputation for exceptional quality and taste.

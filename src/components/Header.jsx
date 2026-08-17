@@ -45,9 +45,11 @@ export default function Header({ currentPage, onNavigate }) {
               }}
             >
               <img 
-                src="https://ksbakers.com/wp-content/uploads/2023/11/KS-Bakers-logo-V1.1.png" 
+                src="/images/logo.png" 
                 alt="KS Bakers Logo" 
                 className="site-logo" 
+                loading="eager"
+                fetchPriority="high"
               />
             </a>
           </div>
@@ -153,9 +155,10 @@ export default function Header({ currentPage, onNavigate }) {
             }}
           >
             <img 
-              src="https://ksbakers.com/wp-content/uploads/2023/11/KS-Bakers-logo-V1.1.png" 
+              src="/images/logo.png" 
               alt="KS Bakers Logo" 
               className="sidebar-logo" 
+              loading="eager"
             />
           </a>
           <button className="close-sidebar" onClick={toggleMobileMenu} aria-label="Close menu">×</button>

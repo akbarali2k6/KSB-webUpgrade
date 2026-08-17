@@ -66,9 +66,10 @@ export default function AboutPage() {
             <div className="about-image-wrap reveal-on-scroll">
               <div className="image-card">
                 <img 
-                  src="https://ksbakers.com/wp-content/uploads/2024/03/About.png" 
+                  src="/images/about.png" 
                   alt="KS Bakers Bakery" 
                   className="about-main-img"
+                  loading="lazy"
                 />
               </div>
             </div>

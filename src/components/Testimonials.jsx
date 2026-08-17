@@ -4,17 +4,17 @@ const testimonialsData = [
   {
     quote: "One of my favorite Bakers ever, It's close to my home now. So, wish the bakery lovers to visit this amazing place for sure. Both vegan and Non vegan lovers. You get best Pizzas, Cakes, Puffs, Rolls and what not. Yummy.",
     name: "Eswar Sane",
-    avatar: "https://ksbakers.com/wp-content/uploads/2024/03/User-testimonial-150x150.png",
+    avatar: "/images/user-testimonial.png",
   },
   {
     quote: "Good small restaurant in the area. Has some sitting and good option for quick bites. Burger sandwich n chat options are good. Pizza is also good. Coffee is nicer too. One can take delivery too.",
     name: "Amit Kulkarni",
-    avatar: "https://ksbakers.com/wp-content/uploads/2024/03/User-testimonial-150x150.png",
+    avatar: "/images/user-testimonial.png",
   },
   {
     quote: "Always loved a cake from them. On top of that KSB gave us loyalty discount which is cherry on top. All guest loved the quality of cake delivered by KS Bakers.",
     name: "Mahesh Dubey",
-    avatar: "https://ksbakers.com/wp-content/uploads/2024/03/User-testimonial-150x150.png",
+    avatar: "/images/user-testimonial.png",
   },
 ];
 

@@ -4,32 +4,32 @@ const categories = [
   {
     id: 'cakes',
     name: 'Cakes',
-    image: 'https://ksbakers.com/wp-content/uploads/2024/03/Cakes-cat-V1.5.png',
+    image: '/images/cakes.png',
   },
   {
     id: 'desserts',
     name: 'Desserts',
-    image: 'https://ksbakers.com/wp-content/uploads/2023/12/Desserts-cat-1.1.png',
+    image: '/images/desserts.png',
   },
   {
     id: 'biscuits',
     name: 'Biscuits',
-    image: 'https://ksbakers.com/wp-content/uploads/2023/12/Biscuits-Cat-1.1.png',
+    image: '/images/biscuits.png',
   },
   {
     id: 'breads',
     name: 'Breads',
-    image: 'https://ksbakers.com/wp-content/uploads/2023/12/Breads-Cat-1.1.png',
+    image: '/images/breads.png',
   },
   {
     id: 'snacks',
     name: 'Snacks',
-    image: 'https://ksbakers.com/wp-content/uploads/2023/12/Snacks-Cat-1.1.png',
+    image: '/images/snacks.png',
   },
   {
     id: 'beverages',
     name: 'Beverages',
-    image: 'https://ksbakers.com/wp-content/uploads/2024/03/Beverages-cat-V1.5.png',
+    image: '/images/beverages.png',
   },
 ];
 
