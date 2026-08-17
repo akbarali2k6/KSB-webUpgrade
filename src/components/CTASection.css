@@ -1,0 +1,93 @@
+.cta-section {
+  position: relative;
+  background-image: linear-gradient(90deg, var(--primary), var(--dark-gold), var(--accent));
+  padding: 80px 0;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  width: 100%;
+}
+
+.cta-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: auto; /* Ensure canvas receives mouse move events */
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+  color: var(--white);
+  pointer-events: none; /* Let pointer events pass to canvas underneath content */
+}
+
+/* Ensure buttons receive pointer events and stay clickable */
+.cta-btn-wrap {
+  pointer-events: auto;
+}
+
+.cta-title {
+  font-family: var(--font-headings);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 5px;
+  line-height: 1.2;
+}
+
+.cta-subtitle {
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 300;
+  color: var(--white);
+  margin-bottom: 25px;
+}
+
+.cta-shop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--white);
+  color: var(--primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 40px;
+  border-radius: 50px;
+  border: 1px solid transparent;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: var(--transition-smooth);
+}
+
+.cta-shop-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  border-color: var(--white);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.cta-heart {
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 60px 0;
+  }
+  .cta-title {
+    font-size: 26px;
+  }
+  .cta-subtitle {
+    font-size: 16px;
+  }
+  .cta-shop-btn {
+    padding: 10px 30px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,81 @@
+.scroll-to-top-btn {
+  position: fixed;
+  bottom: 105px; /* High enough to prevent overlap with the WhatsApp floating button */
+  right: 25px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--white);
+  box-shadow: 0 10px 25px rgba(175, 83, 38, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99;
+  cursor: pointer;
+  border: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px) scale(0.9);
+  transition: opacity 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+              visibility 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+              transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+              box-shadow 0.3s ease,
+              background-color 0.3s ease;
+}
+
+.scroll-to-top-btn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.scroll-to-top-btn:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(175, 83, 38, 0.25);
+  background-color: var(--light-bg);
+}
+
+.scroll-progress-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: rotate(-90deg);
+  width: 100%;
+  height: 100%;
+}
+
+.progress-circle-bg {
+  fill: none;
+  stroke: rgba(175, 83, 38, 0.08);
+}
+
+.progress-circle-bar {
+  fill: none;
+  stroke: var(--primary); /* #af5326 */
+  transition: stroke-dashoffset 0.1s linear;
+  stroke-linecap: round;
+}
+
+.scroll-arrow {
+  color: var(--primary);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  transition: var(--transition-smooth);
+  z-index: 2;
+  margin-top: -2px;
+}
+
+.scroll-to-top-btn:hover .scroll-arrow {
+  color: var(--dark-gold);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .scroll-to-top-btn {
+    bottom: 95px;
+    right: 18px;
+    width: 44px;
+    height: 44px;
+  }
+}

@@ -1,0 +1,11 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+/* Ensure smooth vertical layout for page blocks */
+section {
+  position: relative;
+  width: 100%;
+}

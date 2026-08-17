@@ -1,0 +1,201 @@
+/* FAQ Section Styling */
+
+.faq-section {
+  padding: 100px 0;
+  background-color: var(--white);
+  position: relative;
+}
+
+.faq-section .section-desc {
+  max-width: 650px;
+  margin: 15px auto 0;
+  color: var(--text-light);
+  font-size: 1.1rem;
+}
+
+/* FAQ Layout Grid */
+.faq-categories-grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.faq-category-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-category-title {
+  font-size: 1.4rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(var(--primary-rgb), 0.1);
+  padding-bottom: 8px;
+  position: relative;
+}
+
+.faq-category-title::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 60px;
+  height: 2px;
+  background-color: var(--primary);
+}
+
+.faq-accordion-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Native Details/Summary Styling */
+.faq-disclosure {
+  background-color: var(--light-bg);
+  border-radius: 12px;
+  border: 1px solid rgba(var(--primary-rgb), 0.05);
+  box-shadow: 0 4px 12px var(--shadow-color);
+  overflow: hidden;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.faq-disclosure[open] {
+  border-color: rgba(var(--primary-rgb), 0.25);
+  box-shadow: 0 8px 24px rgba(var(--primary-rgb), 0.06);
+}
+
+.faq-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  cursor: pointer;
+  list-style: none; /* Hide default browser marker */
+  user-select: none;
+  transition: var(--transition-smooth);
+}
+
+/* Hide default marker for webkit browsers */
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-summary:hover {
+  background-color: rgba(var(--primary-rgb), 0.02);
+  color: var(--primary);
+}
+
+.faq-question-text {
+  flex: 1;
+  padding-right: 15px;
+  line-height: 1.4;
+}
+
+.faq-toggle-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.faq-toggle-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Rotate Chevron Icon when Opened */
+.faq-disclosure[open] .faq-toggle-icon {
+  transform: rotate(180deg);
+  color: var(--dark-gold);
+}
+
+/* Answer Content Container */
+.faq-answer-panel {
+  padding: 0 24px 24px;
+  background-color: var(--light-bg);
+  animation: slideDown 0.3s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+
+.faq-answer-text {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--charcoal);
+}
+
+/* Call to Action Footer block */
+.faq-footer-cta {
+  margin-top: 60px;
+  padding: 40px;
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.04) 0%, rgba(var(--accent-rgb), 0.06) 100%);
+  border-radius: 16px;
+  border: 1px solid rgba(var(--primary-rgb), 0.05);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.faq-footer-cta p {
+  font-size: 1.1rem;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.faq-cta-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: var(--primary);
+  color: var(--white);
+  font-weight: 600;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(var(--primary-rgb), 0.15);
+  transition: var(--transition-smooth);
+}
+
+.faq-cta-btn:hover {
+  background-color: var(--dark-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(194, 155, 58, 0.25);
+}
+
+/* CSS Keyframe Animations */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive FAQ section */
+@media (max-width: 768px) {
+  .faq-section {
+    padding: 60px 0;
+  }
+  .faq-summary {
+    padding: 16px 20px;
+    font-size: 0.98rem;
+  }
+  .faq-answer-panel {
+    padding: 0 20px 20px;
+  }
+  .faq-answer-text {
+    font-size: 0.92rem;
+  }
+  .faq-footer-cta {
+    padding: 30px 20px;
+  }
+}
